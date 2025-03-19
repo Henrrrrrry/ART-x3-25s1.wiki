@@ -1,4 +1,4 @@
-### Welcome to the ART-x3-25s1 wiki!
+Welcome to the ART-x3-25s1 wiki!
 
 ## Product Vision
 

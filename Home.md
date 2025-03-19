@@ -8,7 +8,7 @@ Welcome to the ART-x3-25s1 wiki!
 Briefly introduce the project, its purpose, and the main objectives.
 
 ## Quick Links
-- [Stakeholder Analysis](##Stakeholder-Analysis)
+- [Stakeholder Analysis](/Stakeholder-Analysis)
 - [Scenario](#Scenario)
 - [User-Stories](#User-Stories)
 - [Contributing](#contributing)

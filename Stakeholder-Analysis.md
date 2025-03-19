@@ -1,4 +1,3 @@
-# Analysis of Stakeholders of Machine Vision Pedestrian Monitoring Prototype
 ### I. Product Overview
 This project aims to develop a machine vision prototype based on OpenMV to monitor pedestrians at intersections. The dev ice can automatically track the face and body of pedestrians, and use the motor control module to monitor and follow the target in real time until the pedestrian leaves the field of view. This product can be widely used in traffic monitoring, security and other fields, and has important practical value and social significance.
 ### II. Stakeholder Analysis

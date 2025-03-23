@@ -12,7 +12,6 @@ FOR interactive installation artists WHO need to create engaging interactive exp
 - [Personas](https://github.com/Henrrrrrry/ART-x3-25s1/wiki/Personas)
 - [User-Stories](https://github.com/Henrrrrrry/ART-x3-25s1/wiki/User-Stories)
 - [Contributing](https://github.com/Henrrrrrry/ART-x3-25s1/wiki/contributing)
-- [Credits](#credits)
 - [License](#license)
 
 ## What's New

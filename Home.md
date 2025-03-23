@@ -15,5 +15,5 @@ FOR interactive installation artists WHO need to create engaging interactive exp
 
 ## What's New
 
-## [Go back to home page](https://github.com/Henrrrrrry/ART-x3-25s1/wiki/)
+#### [Go back to home page](https://github.com/Henrrrrrry/ART-x3-25s1/wiki/)
 

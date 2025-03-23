@@ -74,3 +74,5 @@ Participate in social welfare activities, demonstrate the social responsibility 
 Pay attention to the laws, regulations and industry standards issued by regulatory agencies, conduct compliance assessments on products in a timely manner, and ensure that products always meet relevant requirements.
 Actively participate in industry exchange activities and technical seminars organized by regulatory agencies, maintain close contact with regulatory agencies, keep abreast of the guidance and requirements of regulatory policies, and provide guidance for the compliance development of products.
 During the product development process, actively accept the supervision and inspection of regulatory agencies, actively cooperate with the work of regulatory agencies, and promptly rectify the problems raised by regulatory agencies to ensure the legality and standardization of the product development process.
+
+#### [Go back to home page](https://github.com/Henrrrrrry/ART-x3-25s1/wiki/)

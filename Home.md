@@ -9,7 +9,7 @@ FOR interactive installation artists WHO need to create engaging interactive exp
 ## Quick Links
 - [Stakeholder Analysis](https://github.com/Henrrrrrry/ART-x3-25s1/wiki/Stakeholder-Analysis)
 - [Scenario](https://github.com/Henrrrrrry/ART-x3-25s1/wiki/Scenario)
-- [Personas](https://github.com/Henrrrrrry/ART-x3-25s1/wiki/Persona)
+- [Personas](https://github.com/Henrrrrrry/ART-x3-25s1/wiki/Personas)
 - [User-Stories](https://github.com/Henrrrrrry/ART-x3-25s1/wiki/User-Stories)
 - [Contributing](https://github.com/Henrrrrrry/ART-x3-25s1/wiki/contributing)
 - [Credits](#credits)

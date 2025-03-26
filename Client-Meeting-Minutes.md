@@ -16,7 +16,7 @@
 4. Project timeline and next steps
 5. Team role assignments
 
-**Discussion Points**
+**Discussion Points**:
 
 1. **Introductions**
 - New team members were introduced to the client
@@ -70,14 +70,14 @@
 
  **Minute Taker**: Qianwen Shen
 
-**Agenda**
+**Agenda**:
 1. Progress update
 2. Presentation of movement solution options
 3. Client feedback and decision
 4. Hardware discussion
 5. Next steps
 
-** Discussion Points**
+** Discussion Points**:
 
  1. **Progress Update**
 - Team reported completion of user stories and PBIs

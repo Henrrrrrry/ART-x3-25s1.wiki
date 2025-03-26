@@ -77,7 +77,7 @@
 4. Hardware discussion
 5. Next steps
 
-** Discussion Points**:
+**Discussion Points**:
 
  1. **Progress Update**
 - Team reported completion of user stories and PBIs
@@ -109,7 +109,7 @@ Two possible tracking solutions were presented to the client:
 - Continue with planned sprint activities
 - Prepare hardware integration plan
 
-** Action Items**
+**Action Items**
 - Talking about the algorithms
 
 **Next Meeting**

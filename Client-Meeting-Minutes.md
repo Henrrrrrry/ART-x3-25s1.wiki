@@ -19,11 +19,11 @@
 
 **Discussion Points**
 
-##### 1. Introductions
+1. **Introductions**
 - New team members were introduced to the client
 - This semester's project is completely different from last semester's work
 
-##### 2. Project Overview
+2. **Project Overview**
 - The client presented their vision for this semester's project
 - Main goal: Develop a system that can track human movement
   - Camera captures and follows a person
@@ -31,7 +31,7 @@
   - System tracks one person at a time
   - When the current tracked person disappears, system will track the next person
 
-##### 3. Hardware Components
+3. **Hardware Components**
 - Client provided initial hardware design
 - Technology stack will include MicroPython
 - Hardware components:
@@ -39,18 +39,18 @@
   - Active spotlight
   - System will track people's bodies and faces
 
-##### 4. Next Steps
+4. **Next Steps**
 - Team will need to create user stories, PBIs, and SBIs
 - All team members will spend the next 1-2 weeks learning necessary skills for the project
 
-##### 5. Team Role Assignments
+5. **Team Role Assignments**
 - Scrum Master: Jia Hou
 - DevOps: Hongyu Li
 - Product Owner: Muchen Li
 - PM/Spokesman: Zijun Zhou
 - Technical Leads (2): Qianwen Shen & Leliang Wang
 
-#### Action Items
+**Action Items**
 - Create user stories, PBIs, and SBIs
 - Complete individual learning of required skills within 1-2 weeks
 - Prepare for next client meeting
@@ -77,11 +77,11 @@
 
 ** Discussion Points**
 
-##### 1. Progress Update
+ 1. **Progress Update**
 - Team reported completion of user stories and PBIs
 - Presented documentation of work completed since last meeting
 
-##### 2. Movement Solution Options
+2. **Movement Solution Options**
 Two possible tracking solutions were presented to the client:
 - **Option 1:** Centered Tracking
   - Detected person remains centered in frame at all times
@@ -93,17 +93,16 @@ Two possible tracking solutions were presented to the client:
   - Camera only moves when person's center point exceeds this area
   - Reduces constant minor adjustments
 
-##### 3. Client Feedback
+3. **Client Feedback**
 - Client preferred Option 1 (Centered Tracking)
 - Rationale: Client wants the camera and spotlight to follow the person continuously
 - Spotlight will be positioned adjacent to the camera and move together with it
 
-##### 4. Hardware Discussion
+4. **Hardware Discussion**
 - Discussed OpenMV server shield implementation
 - Confirmed that spotlight will be mounted next to the camera
 - Both components will move in unison to track subjects
-
-##### 5. Next Steps
+5. **Next Steps**
 - Begin implementation of the centered tracking solution
 - Continue with planned sprint activities
 - Prepare hardware integration plan

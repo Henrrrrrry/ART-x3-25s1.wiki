@@ -12,4 +12,4 @@ As Michael walks beneath a tall pole along the pathway, a spotlight suddenly shi
 
 Michael finds the experience transforms his usual walk. He becomes aware of himself in the space, notices other students watching him, and becomes conscious of his movements. After trying different ways of moving to see how the spotlight responds, he continues on his way. When he moves out of range, the spotlight transitions to follow another student entering the area. The next day, Michael purposely takes the same route again, curious to experience the interactive installation once more.
 
-#### [Go back to home page](https://github.com/Henrrrrrry/ART-x3-25s1/wiki/)
+**[Go back to home page](https://github.com/Henrrrrrry/ART-x3-25s1/wiki/)**

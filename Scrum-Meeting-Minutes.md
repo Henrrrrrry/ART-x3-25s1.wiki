@@ -23,7 +23,7 @@
 
 - Discuss two tracing methods, team members have different ideas about this.
 - Discuss the efforts required to fulfill client requirements.
-- Discuss the algorithms.
+- Discuss the algorithms could be used.
 
 
 **Problems for Next Week**
@@ -56,7 +56,7 @@
 
 **Blockers & Issues**
 
-- Each time the host and camera reconnect, they will be restored to the default code page, which may cause code loss.
+- Zijun: Each time the host and camera reconnect, they will be restored to the default code page, which may cause code loss.
 
 
 **Problems for Next Week**

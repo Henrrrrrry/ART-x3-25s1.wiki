@@ -13,4 +13,4 @@
 - User Story: As a developer, I want the system to provide feedback on human detection accuracy and tracking stability, so I can make adjustments in real time to improve performance.
 
 
-** [Go back to home page](https://github.com/Henrrrrrry/ART-x3-25s1/wiki/)**
+**[Go back to home page](https://github.com/Henrrrrrry/ART-x3-25s1/wiki/)**

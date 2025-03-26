@@ -57,31 +57,37 @@ Regulatory agencies and development teams: The development team should actively 
 
 **IV. Stakeholder management strategy**
 
+
 **(I)Customer management strategy**
 
 Establish a regular communication mechanism, report project progress to customers weekly or monthly, answer customer questions in a timely manner, and enhance customer confidence in the project.
 Strictly evaluate the changes in requirements proposed by customers, weigh the impact of the changes on project progress, cost and quality, and negotiate with customers to determine a reasonable change plan.
 Before project delivery, invite customers to participate in product acceptance testing, and make final optimization adjustments to the product based on customer feedback to ensure that the product meets customer expectations.
+
 **(II)Development team management strategy**
 
 Clearly define the division of responsibilities among team members, formulate detailed work plans and schedules, and ensure that each member is clear about their work tasks and time nodes.
 Regularly organize technical exchanges and training activities within the team to improve the professional skills of team members and promote knowledge sharing and collaboration among team members.
 Establish an effective team incentive mechanism, give corresponding rewards based on members' work performance and contributions, and improve the work enthusiasm and creativity of team members.
+
 **(III)Supplier management strategy**
 
 When selecting suppliers, conduct comprehensive market research and evaluation, comprehensively consider factors such as supplier's product quality, price, delivery time, technical support, etc., and select the supplier that best meets project needs.
 Sign a detailed procurement contract with the supplier, clarify product quality standards, after-sales service terms and other contents, and ensure that the supplier can fulfill its obligations in accordance with the contract requirements.
 Communicate with suppliers regularly, feedback problems and improvement suggestions found during product use, jointly explore product optimization and upgrade solutions, and promote suppliers to continuously improve product quality and service levels.
+
 **(IV)End-user management strategy**
 
 During the product development process, actively communicate with potential end users to understand their actual needs and pain points, integrate user needs into product design, and improve the market adaptability of products.
 Provide end users with comprehensive training and after-sales services, including product installation and commissioning, operation training, technical support, etc., to help users quickly master the use of products and improve user satisfaction with products.
 Establish user feedback channels, collect user experience and opinions in a timely manner, continuously improve and optimize products, and continuously meet user expectations.
+
 **(V)Social public management strategy**
 
 During the product promotion process, through publicity materials, media reports, etc., introduce the functions, advantages and positive impact of the product to the public in detail, and improve the public's awareness and understanding of the product.
 Pay attention to the public's questions and suggestions on the product, respond and deal with them in a timely manner, actively improve the problems existing in the product, and enhance the public's trust in the product.
 Participate in social welfare activities, demonstrate the social responsibility of products, establish a good brand image, and create a good social public opinion environment for the market promotion of products.
+
 **(VI)Regulatory Management Strategy**
 
 Pay attention to the laws, regulations and industry standards issued by regulatory agencies, conduct compliance assessments on products in a timely manner, and ensure that products always meet relevant requirements.

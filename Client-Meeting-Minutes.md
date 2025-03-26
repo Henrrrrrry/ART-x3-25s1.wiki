@@ -1,4 +1,3 @@
-## Client Meeting Minutes
 
 ### Week 3
 

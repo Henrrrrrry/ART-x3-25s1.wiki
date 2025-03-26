@@ -63,8 +63,11 @@
 
 
  **Date**: 12/03/2025
+
  **Client**: Sui Jackson
+
  **Attendees**: Qianwen Shen, Muchen Li, Hongyu Li, Leliang Wang, Zijun Zhou
+
  **Minute Taker**: Qianwen Shen
 
 **Agenda**

@@ -10,14 +10,14 @@
 
  **Minute Taker**: Qianwen Shen
 
-#### Agenda:
+**Agenda**:
 1. Team introductions
 2. Project overview
 3. Hardware requirements
 4. Project timeline and next steps
 5. Team role assignments
 
-#### Discussion Points
+**Discussion Points**
 
 ##### 1. Introductions
 - New team members were introduced to the client
@@ -55,7 +55,7 @@
 - Complete individual learning of required skills within 1-2 weeks
 - Prepare for next client meeting
 
-#### Next Meeting
+**Next Meeting**
 12/03/2025
 
 ***
@@ -68,14 +68,14 @@
  **Attendees**: Qianwen Shen, Muchen Li, Hongyu Li, Leliang Wang, Zijun Zhou
  **Minute Taker**: Qianwen Shen
 
-#### Agenda
+**Agenda**
 1. Progress update
 2. Presentation of movement solution options
 3. Client feedback and decision
 4. Hardware discussion
 5. Next steps
 
-#### Discussion Points
+** Discussion Points**
 
 ##### 1. Progress Update
 - Team reported completion of user stories and PBIs
@@ -108,10 +108,10 @@ Two possible tracking solutions were presented to the client:
 - Continue with planned sprint activities
 - Prepare hardware integration plan
 
-#### Action Items
+** Action Items**
 - Talking about the algorithms
 
-#### Next Meeting
+**Next Meeting**
 19/03/2025
 
 ***
@@ -125,13 +125,13 @@ Two possible tracking solutions were presented to the client:
 
 **Minute Taker:** Qianwen Shen
 
-#### Agenda:
+**Agenda**:
 1. Review of user stories and personas
 2. Technical approach discussion
 3. Hardware implementation challenges
 4. Project next steps
 
-#### Discussion Points
+**Discussion Points**
 
 1. **User Stories and Personas Review**
   * Team presented completed user stories and personas to the client
@@ -154,14 +154,14 @@ Two possible tracking solutions were presented to the client:
   * Develop solution for code persistence issue
   * Begin implementation of basic tracking functionality
 
-#### Action Items
+**Action Items**
 * Research and test self-trained model options
 * Develop backup system for OpenMV code
 * Create implementation plan for tracking system
 * Prepare progress update for next meeting
 
-#### Next Meeting
+**Next Meeting**
 19/03/2025
 
 
-#### [Go back to home page](https://github.com/Henrrrrrry/ART-x3-25s1/wiki/)
+**[Go back to home page](https://github.com/Henrrrrrry/ART-x3-25s1/wiki/)**

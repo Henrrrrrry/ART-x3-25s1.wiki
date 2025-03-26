@@ -2,10 +2,13 @@
 
 ### Week 3
 
-###### Date: 05/03/2025
-###### Client: Sui Jackson
-###### Attendees: Qianwen Shen, Jia hou, Muchen Li, Hongyu Li, Leliang Wang, Zijun Zhou
-###### Minute Taker: Qianwen Shen
+ Date: 05/03/2025
+
+ Client: Sui Jackson
+
+ Attendees: Qianwen Shen, Jia hou, Muchen Li, Hongyu Li, Leliang Wang, Zijun Zhou
+
+ Minute Taker: Qianwen Shen
 
 #### Agenda:
 1. Team introductions
@@ -60,10 +63,10 @@
 
 
 
-###### Date: 12/03/2025
-###### Client: Sui Jackson
-###### Attendees: Qianwen Shen, Muchen Li, Hongyu Li, Leliang Wang, Zijun Zhou
-###### Minute Taker: Qianwen Shen
+ Date: 12/03/2025
+ Client: Sui Jackson
+ Attendees: Qianwen Shen, Muchen Li, Hongyu Li, Leliang Wang, Zijun Zhou
+ Minute Taker: Qianwen Shen
 
 #### Agenda
 1. Progress update

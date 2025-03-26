@@ -10,6 +10,7 @@ FOR interactive installation artists WHO need to create engaging interactive exp
 - [Client-Meeting-Minutes](https://github.com/Henrrrrrry/ART-x3-25s1/wiki/Client-Meeting-Minutes)
 - [Personas](https://github.com/Henrrrrrry/ART-x3-25s1/wiki/Personas)
 - [Scenario](https://github.com/Henrrrrrry/ART-x3-25s1/wiki/Scenario)
+- [Scrum-Meeting-Minutes](https://github.com/Henrrrrrry/ART-x3-25s1/wiki/Scrum-Meeting-Minutes)
 - [Stakeholder Analysis](https://github.com/Henrrrrrry/ART-x3-25s1/wiki/Stakeholder-Analysis)
 - [User-Stories](https://github.com/Henrrrrrry/ART-x3-25s1/wiki/User-Stories)
 - [License](#license)

@@ -41,8 +41,11 @@
 
 
 **Date**: 19/03/2025
+
 **Meeting Facilitor**: Sasha P.
+
 **Attendees**: Qianwen Shen, Jia hou, Muchen Li, Hongyu Li, Leliang Wang, Zijun Zhou
+
 **Minute Taker**: Jia Hou
 
 **Today's progress**:

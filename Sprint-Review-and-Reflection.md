@@ -20,7 +20,7 @@ The team has begun exploring TensorFlow options and worked on XML transfer to ca
 
 **Stakeholder Feedback and Response**:
 
-***1. Tutor Feedback***：
+**1. Tutor Feedback**：
 
 After meeting with our tutor, we received valuable advice regarding our project documentation:
 1. Regarding our scenario, the tutor suggested we should address potential privacy concerns by:
@@ -31,7 +31,7 @@ After meeting with our tutor, we received valuable advice regarding our project 
 
 These suggestions have been incorporated into our planning for Sprint 2, with specific tasks created to address privacy considerations and improve our user stories.
 
-***2. Client Feedback***：
+**2. Client Feedback**：
 
 Our client, Sui Jackson, provided positive feedback on our progress during Sprint 1. He was particularly impressed with our scenario development and product vision, noting that they effectively captured the artistic intent of the installation.
 

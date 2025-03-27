@@ -1,4 +1,4 @@
-## Sprint 1
+# Sprint 1
 
 
 **Sprint Overview**:
@@ -87,7 +87,7 @@ The client expressed enthusiasm about our team's grasp of the project goals and 
 
 The team will create and assign corresponding issues in GitLab based on the priorities identified in this retrospective meeting. We will focus particularly on tracking model selection, resolving code persistence issues, and implementing privacy notification mechanisms as key tasks. Each issue will include clear completion criteria, deadlines, and assignees, with progress tracked in daily stand-ups. Through more granular task breakdown and dependency management, we will ensure a smoother and more efficient workflow in Sprint 2, delivering the working prototype as planned.
 
-**Adjustments for Next Sprint**：
+# Adjustments for Next Sprint：
 
 - Accelerate code development with more focused technical sessions
 - Make a definitive decision on tracking model selection

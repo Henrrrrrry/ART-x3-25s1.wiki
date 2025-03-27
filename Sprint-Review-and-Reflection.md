@@ -18,7 +18,7 @@ The team has begun exploring TensorFlow options and worked on XML transfer to ca
 
 
 **Stakeholder Feedback and Response**：
-
+The client affirmed our stakeholder analysis and also raised some opinions. As an installation artist, the client hopes that the stakeholders of his products are more related to art or artistic expression. The current stakeholder analysis seems to be a bit too broad. For example, we mentioned in the analysis report that the project results can be used for municipal construction. In response, the client said that the computing power of the processor equipped with the prototype currently developed by our team is very limited, and it is actually difficult to perform related work, because the chip of the camera of this prototype cannot meet the requirements of municipal work in terms of recognition or tracking capabilities. Even upgraded cameras with more powerful computing power and equipped with virtual machines find it difficult to do this. He believes that we should narrow the scope of stakeholders and focus more on the limited range of work that this limited machine can do. We agree with this view and have considered modifying the analysis report.
 
 
 

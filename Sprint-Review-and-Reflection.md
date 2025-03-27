@@ -1,4 +1,4 @@
-# Sprint 1 Review and Reflection
+# Sprint 1
 
 ## Sprint Overview
 

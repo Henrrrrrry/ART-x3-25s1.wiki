@@ -39,8 +39,9 @@ Sui suggested we refine our stakeholder analysis to focus more on artistic appli
 
 The client expressed enthusiasm about our team's grasp of the project goals and appreciated our detailed documentation of the user experience. We plan to maintain close collaboration with him to ensure our final product matches his artistic vision.
 
-# Sprint Retrospective
-## Start (What to Begin)
+**Sprint Retrospective**:
+
+**1. Start (What to Begin)**:
 
 1. **Strengthen Technical Development**
    * Schedule more targeted technical meetings focused on resolving specific OpenMV camera issues
@@ -56,7 +57,7 @@ The client expressed enthusiasm about our team's grasp of the project goals and 
    * Implement a more rigorous dependency tracking system to ensure tasks are completed in the correct order
    * Create more detailed weekly progress checkpoints to identify and resolve blockers promptly
 
-## Stop (What to Cease)
+**2. Stop (What to Cease)**:
 
 1. **Avoid Technical Direction Uncertainty**
    * Stop exploring multiple technical paths simultaneously without making decisions
@@ -69,7 +70,7 @@ The client expressed enthusiasm about our team's grasp of the project goals and 
 3. **Overcome Documentation Over-generalization**
    * Stop creating overly general user stories; ensure each story is specific enough to be implemented and tested
 
-## Continue (What to Maintain)
+**3. Continue (What to Maintain)**:
 
 1. **Maintain Active Client Communication**
    * Continue working closely with Sui Jackson to ensure the work aligns with his artistic vision
@@ -83,7 +84,7 @@ The client expressed enthusiasm about our team's grasp of the project goals and 
    * Continue refining product vision, user stories, personas, and scenarios
    * Maintain good communication and knowledge sharing between team members
 
-## Next Steps Action Plan
+**4. Next Steps Action Plan**:
 
 The team will create and assign corresponding issues in GitLab based on the priorities identified in this retrospective meeting. We will focus particularly on tracking model selection, resolving code persistence issues, and implementing privacy notification mechanisms as key tasks. Each issue will include clear completion criteria, deadlines, and assignees, with progress tracked in daily stand-ups. Through more granular task breakdown and dependency management, we will ensure a smoother and more efficient workflow in Sprint 2, delivering the working prototype as planned.
 

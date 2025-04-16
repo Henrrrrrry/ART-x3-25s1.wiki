@@ -1,5 +1,3 @@
-**Team Responsibilities**
-
 **Scrum Master: Jia Hou**
 * Facilitates all Scrum events (Sprint Planning, Daily Scrums, Sprint Reviews, Retrospectives)
 * Removes impediments that block team progress

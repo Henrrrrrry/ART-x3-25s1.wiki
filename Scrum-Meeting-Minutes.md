@@ -70,3 +70,38 @@
 
 **Next Meeting**
 26/03/2025
+
+***
+## Week 6
+
+
+
+**Date**: 26/03/2025
+
+**Meeting Facilitor**: Sasha P.
+
+**Attendees**: Qianwen Shen, Jia hou, Muchen Li, Hongyu Li, Leliang Wang, Zijun Zhou
+
+**Minute Taker**: Jia Hou
+
+**Today's progress**:
+[Qianwen Shen]: Write Wiki.
+[Jia Hou]: Modify backlogs, record scrum meeting.
+[Muchen Li]: Modify backlogs.
+[Hongyu Li]: Work on tensorfollow.
+[Leliang Wang]: Connect issues with user stories.
+[Zijun Zhou]: Make xml transfer to cascade.
+
+
+**Blockers & Issues**
+
+The default model in OpenMv open track humen's face not body, we need to train a new model or connect other moder to OpenMv.
+
+
+**Problems for Next Week**
+Prepare for sprint 2.
+Choose model for complete work.
+
+
+**Next Meeting**
+16/04/2025

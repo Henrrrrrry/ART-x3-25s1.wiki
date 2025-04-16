@@ -105,3 +105,38 @@ Choose model for complete work.
 
 **Next Meeting**
 16/04/2025
+
+## Week 7
+
+
+
+**Date**: 16/04/2025
+
+**Meeting Facilitor**: Sasha P.
+
+**Attendees**: Qianwen Shen, Jia hou, Muchen Li, Hongyu Li, Leliang Wang, Zijun Zhou
+
+**Minute Taker**: Jia Hou
+
+**Today's progress**:
+[Qianwen Shen]: Worked on the Wiki and studied the Uno R3.
+[Jia Hou]: Worked on the Wiki, recorded the Scrum meeting, and studied the Uno R3.
+[Muchen Li]: Worked on the Wiki and studied the Uno R3.
+[Hongyu Li]: Enabled the camera to recognize and track faces; studied OpenMV.
+[Leliang Wang]: Attempted to connect the Uno with the S90 and control angles via computer.
+[Zijun Zhou]: Enabled the camera to recognize and track faces; studied OpenMV.
+
+
+**Blockers & Issues**
+
+The camera is unable to continuously track a single person; it often detects and tries to track multiple faces at the same time.
+
+
+**Problems for Next Week**
+Solve the problem of camera tracking.
+Working on uno R3.
+Prepare for sprint2.
+
+
+**Next Meeting**
+23/04/2025

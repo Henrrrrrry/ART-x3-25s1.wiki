@@ -162,7 +162,147 @@ Two possible tracking solutions were presented to the client:
 * Prepare progress update for next meeting
 
 **Next Meeting**
-26/03/2025
+26/0/2025
+
+I'll create two more weeks of meeting minutes following the format you provided.
+
+## Week 6
+**Date:** 26/03/2025
+**Client:** Sui Jackson
+**Attendees:** Qianwen Shen, Jia Hou, Muchen Li, Hongyu Li, Leliang Wang, Zijun Zhou
+**Minute Taker:** Jia Hou
+**Agenda**:
+1. Progress updates from team members
+2. Discussion of model selection
+3. Hardware integration planning
+4. Backlog refinement
+
+**Discussion Points**
+1. **Progress Updates**
+   * Qianwen Shen reported progress on Wiki documentation
+   * Jia Hou updated on backlog modifications and Scrum meeting recording
+   * Muchen Li worked on backlog refinements
+   * Hongyu Li focused on TensorFlow implementation
+   * Leliang Wang connected issues with user stories
+   * Zijun Zhou worked on XML to cascade conversion
+
+2. **Model Selection Challenges**
+   * Team identified that default OpenMV model tracks faces not bodies
+   * Discussed options for training a custom model
+   * Evaluated performance requirements for different tracking approaches
+   * Need to test several options before final selection
+
+3. **Hardware Integration**
+   * Initial tests revealed code persistence issues in OpenMV
+   * Backup protocol implementation discussed
+   * Team established development workflow to minimize data loss
+
+4. **Sprint Planning**
+   * Prepared foundational tasks for Sprint 2
+   * Prioritized model selection and implementation
+   * Assigned responsibilities for next development cycle
+
+**Action Items**
+* Continue research on model options for body tracking
+* Implement backup solution for OpenMV code
+* Begin Uno R3 study for hardware integration
+* Update project Wiki with technical findings
+* Refine backlog based on new technical insights
+
+**Next Meeting**
+16/04/2025
+
+## Week 7
+**Date:** 16/04/2025
+**Client:** Sui Jackson
+**Attendees:** Qianwen Shen, Jia Hou, Muchen Li, Hongyu Li, Leliang Wang, Zijun Zhou
+**Minute Taker:** Jia Hou
+**Agenda**:
+1. Sprint 1 review
+2. Technical progress updates
+3. Hardware integration status
+4. Sprint 2 planning
+
+**Discussion Points**
+1. **Technical Progress**
+   * Qianwen Shen, Jia Hou, and Muchen Li studied Uno R3 capabilities and Wiki updates
+   * Hongyu Li and Zijun Zhou successfully implemented face recognition and tracking
+   * Leliang Wang attempted Uno R3 and S90 servo motor integration
+
+2. **Face Tracking Implementation**
+   * Team successfully implemented basic face recognition
+   * Demo presented to client showing tracking capability
+   * Client provided feedback on tracking sensitivity
+   * Discussed limitations of current implementation
+
+3. **Hardware Integration Challenges**
+   * Progress made on connecting Uno with S90 servo motor
+   * Computer control of angles partially working
+   * Need further development for smooth angle transitions
+   * Identified power supply issues affecting motor performance
+
+4. **Multi-tracking Issue**
+   * Team identified major challenge: camera detects multiple faces simultaneously
+   * Discussed potential solutions including priority algorithms
+   * Need to implement single-subject persistent tracking
+   * May require additional sensor data or algorithm refinement
+
+**Action Items**
+* Develop algorithm to prioritize and continuously track a single subject
+* Complete Uno R3 and servo motor integration
+* Continue OpenMV study for improved tracking capabilities
+* Prepare technical architecture for Sprint 2
+* Document current limitations and proposed solutions
+
+**Next Meeting**
+23/04/2025
+
+## Week 8
+**Date:** 23/04/2025
+**Client:** Sui Jackson
+**Attendees:** Qianwen Shen, Jia Hou, Muchen Li, Hongyu Li, Leliang Wang, Zijun Zhou
+**Minute Taker:** Jia Hou
+**Agenda**:
+1. Sprint 2 progress review
+2. Algorithm development update
+3. Hardware integration status
+4. Performance optimization discussion
+
+**Discussion Points**
+1. **Motor Control Development**
+   * Qianwen Shen and Leliang Wang researched full-angle motor movement
+   * Demonstrated improved motor control responsiveness
+   * Discussed need for smoother transitions between positions
+   * Client expressed satisfaction with motor control progress
+
+2. **Detection Algorithm Improvements**
+   * Hongyu Li and Zijun Zhou implemented hierarchical detection
+   * New algorithm prioritizes full-body detection with upper-body fallback
+   * Performance metrics presented showing improved tracking consistency
+   * Client provided feedback on detection accuracy
+
+3. **Hardware Limitations Assessment**
+   * Team conducted thorough analysis of hardware capabilities
+   * Identified key performance bottlenecks
+   * Discussed tradeoff between accuracy and performance
+   * Proposed optimizations within current hardware constraints
+
+4. **Environmental Factors**
+   * Documented impact of ambient lighting on detection accuracy
+   * Testing revealed significant performance variation under different conditions
+   * Team proposed adaptive calibration system to handle lighting changes
+   * Need for more robust detection under varied lighting conditions
+
+**Action Items**
+* Continue optimization of body detection algorithms
+* Complete motor control integration for smooth angle transitions
+* Implement lighting adaptation techniques
+* Conduct extensive testing under various environmental conditions
+* Update project documentation with performance findings
+* Prepare for Sprint 2 review with comprehensive demo
+
+**Next Meeting**
+30/04/2025
 
 
 **[Go back to home page](https://github.com/Henrrrrrry/ART-x3-25s1/wiki/)**

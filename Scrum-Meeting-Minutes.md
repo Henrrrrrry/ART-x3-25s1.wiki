@@ -85,12 +85,12 @@
 **Minute Taker**: Jia Hou
 
 **Today's progress**:
-[Qianwen Shen]: Write Wiki.
-[Jia Hou]: Modify backlogs, record scrum meeting.
-[Muchen Li]: Modify backlogs.
-[Hongyu Li]: Work on tensorfollow.
-[Leliang Wang]: Connect issues with user stories.
-[Zijun Zhou]: Make xml transfer to cascade.
+1. [Qianwen Shen]: Write Wiki.
+2. [Jia Hou]: Modify backlogs, record scrum meeting.
+3. [Muchen Li]: Modify backlogs.
+4. [Hongyu Li]: Work on tensorfollow.
+5. [Leliang Wang]: Connect issues with user stories.
+6. [Zijun Zhou]: Make xml transfer to cascade.
 
 
 **Blockers & Issues**
@@ -119,12 +119,12 @@ Choose model for complete work.
 **Minute Taker**: Jia Hou
 
 **Today's progress**:
-[Qianwen Shen]: Worked on the Wiki and studied the Uno R3.
-[Jia Hou]: Worked on the Wiki, recorded the Scrum meeting, and studied the Uno R3.
-[Muchen Li]: Worked on the Wiki and studied the Uno R3.
-[Hongyu Li]: Enabled the camera to recognize and track faces; studied OpenMV.
-[Leliang Wang]: Attempted to connect the Uno with the S90 and control angles via computer.
-[Zijun Zhou]: Enabled the camera to recognize and track faces; studied OpenMV.
+1. [Qianwen Shen]: Worked on the Wiki and studied the Uno R3.
+2. [Jia Hou]: Worked on the Wiki, recorded the Scrum meeting, and studied the Uno R3.
+3. [Muchen Li]: Worked on the Wiki and studied the Uno R3.
+4. [Hongyu Li]: Enabled the camera to recognize and track faces; studied OpenMV.
+5. [Leliang Wang]: Attempted to connect the Uno with the S90 and control angles via computer.
+6. [Zijun Zhou]: Enabled the camera to recognize and track faces; studied OpenMV.
 
 
 **Blockers & Issues**

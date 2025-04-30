@@ -95,12 +95,12 @@
 
 **Blockers & Issues**
 
-The default model in OpenMv open track humen's face not body, we need to train a new model or connect other moder to OpenMv.
+- The default model in OpenMv open track humen's face not body, we need to train a new model or connect other moder to OpenMv.
 
 
 **Problems for Next Week**
-Prepare for sprint 2.
-Choose model for complete work.
+- Prepare for sprint 2.
+- Choose model for complete work.
 
 
 **Next Meeting**
@@ -129,13 +129,13 @@ Choose model for complete work.
 
 **Blockers & Issues**
 
-The camera is unable to continuously track a single person; it often detects and tries to track multiple faces at the same time.
+- The camera is unable to continuously track a single person; it often detects and tries to track multiple faces at the same time.
 
 
 **Problems for Next Week**
-Solve the problem of camera tracking.
-Working on uno R3.
-Prepare for sprint2.
+- Solve the problem of camera tracking.
+- Working on uno R3.
+- Prepare for sprint2.
 
 
 **Next Meeting**
@@ -164,13 +164,13 @@ Prepare for sprint2.
 
 **Blockers & Issues**
 
-Faced low accuracy due to hardware limitations, performance constraints, and ambient lighting.
-Smooth performance requires sacrificing detection precision under current conditions.
+- Faced low accuracy due to hardware limitations, performance constraints, and ambient lighting.
+- Smooth performance requires sacrificing detection precision under current conditions.
 
 
 **Problems for Next Week**
-Working on uno R3, motor and body detection.
-Prepare for sprint2.
+- Working on uno R3, motor and body detection.
+- Prepare for sprint2.
 
 
 **Next Meeting**

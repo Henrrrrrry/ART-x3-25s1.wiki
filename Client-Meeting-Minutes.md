@@ -170,7 +170,6 @@ I'll create two more weeks of meeting minutes following the format you provided.
 **Date:** 26/03/2025
 **Client:** Sui Jackson
 **Attendees:** Qianwen Shen, Jia Hou, Muchen Li, Hongyu Li, Leliang Wang, Zijun Zhou
-**Minute Taker:** Jia Hou
 **Agenda**:
 1. Progress updates from team members
 2. Discussion of model selection
@@ -216,7 +215,6 @@ I'll create two more weeks of meeting minutes following the format you provided.
 **Date:** 16/04/2025
 **Client:** Sui Jackson
 **Attendees:** Qianwen Shen, Jia Hou, Muchen Li, Hongyu Li, Leliang Wang, Zijun Zhou
-**Minute Taker:** Jia Hou
 **Agenda**:
 1. Sprint 1 review
 2. Technical progress updates
@@ -261,7 +259,6 @@ I'll create two more weeks of meeting minutes following the format you provided.
 **Date:** 23/04/2025
 **Client:** Sui Jackson
 **Attendees:** Qianwen Shen, Jia Hou, Muchen Li, Hongyu Li, Leliang Wang, Zijun Zhou
-**Minute Taker:** Jia Hou
 **Agenda**:
 1. Sprint 2 progress review
 2. Algorithm development update

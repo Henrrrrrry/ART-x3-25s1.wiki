@@ -140,3 +140,38 @@ Prepare for sprint2.
 
 **Next Meeting**
 23/04/2025
+
+## Week 
+
+
+
+**Date**: 23/04/2025
+
+**Meeting Facilitor**: Sasha P.
+
+**Attendees**: Qianwen Shen, Jia hou, Muchen Li, Hongyu Li, Leliang Wang, Zijun Zhou
+
+**Minute Taker**: Jia Hou
+
+**Today's progress**:
+1. [Qianwen Shen]: Studied motor functionality and researched how to enable full-angle motor movement.
+2. [Jia Hou]: Worked on the Wiki, recorded the Scrum meeting, and studied the OpenMV.
+3. [Muchen Li]: Worked on the Wiki and studied the OpenMV.
+4. [Hongyu Li]: Implemented an algorithm prioritizing full-body detection, with fallback to upper-body when necessary.
+5. [Leliang Wang]: Studied motor functionality and researched how to enable full-angle motor movement with qianwen.
+6. [Zijun Zhou]: Implemented an algorithm prioritizing full-body detection, with fallback to upper-body when necessary with hongyu.
+
+
+**Blockers & Issues**
+
+Faced low accuracy due to hardware limitations, performance constraints, and ambient lighting.
+Smooth performance requires sacrificing detection precision under current conditions.
+
+
+**Problems for Next Week**
+Working on uno R3, motor and body detection.
+Prepare for sprint2.
+
+
+**Next Meeting**
+30/04/2025

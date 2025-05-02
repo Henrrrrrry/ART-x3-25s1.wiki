@@ -114,7 +114,8 @@ We've explored multiple approaches to resolve the servo motor power and control 
 
 **1. Tutor Feedback**:
 Our tutor reviewed our Sprint 2 progress and provided constructive feedback:
-请补上
+    1.Regarding how to conduct effective testing, the tutor pointed out that we should classify and group different samples. Specifically, we should group actions of walking into the center of the camera from different angles into groups of 1-10, for example. Then observe the recognition accuracy and reaction speed of the algorithm for the portrait each time. Then generate a comprehensive score to evaluate the algorithm each time.
+    2.The tutor is very concerned about the communication between us and the client. He believes that whenever we encounter software and hardware related problems, we should contact the client in time to ensure that the problem is solved in time and to ensure that the project does not deviate from the initial concept.
 We have incorporated this feedback into our planning for Sprint 3, with a stronger emphasis on technical implementation and more granular task division for complex features.
 
 **2. Client Feedback**:

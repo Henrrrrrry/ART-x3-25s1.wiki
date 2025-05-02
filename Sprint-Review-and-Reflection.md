@@ -180,8 +180,4 @@ For Sprint 3, we will reorganize our approach to the motor control challenge by 
 
 **Adjustments for Next Sprint**:
 
-- Prioritize servo motor integration and control as the primary technical focus
-- Implement a more structured approach to hardware testing and configuration
-- Complete the privacy notification mechanism based on tutor feedback
-- Integrate detection algorithms with visual feedback components
-- Begin end-to-end system testing with available components even if all features aren't complete
+补上

@@ -92,3 +92,96 @@ The team will create and assign corresponding issues in GitLab based on the prio
 - Implement solution for code persistence issue
 - Create a working prototype of the basic tracking functionality
 - Establish clearer task dependencies to improve workflow
+
+
+# Sprint 2
+
+**Sprint Overview**:
+
+During Sprint 2, our team focused on advancing the technical implementation of the SpotlightTrack project based on the foundation established in Sprint 1. We made significant progress in developing the human body detection and tracking capabilities while also addressing the feedback received from our tutor and client. Despite facing some challenges with motor control integration, we successfully implemented key features that move us closer to our project goals.
+
+**Key Accomplishments**:
+
+We completed one planned milestone as expected, implementing a robust detection system that supports both full-body and half-body tracking. We optimized our camera algorithms to improve tracking accuracy and responsiveness. Additionally, we refined our documentation based on stakeholder feedback, adding detailed team responsibility information to the wiki and addressing privacy considerations in our scenarios. While we made progress on most planned tasks, we encountered difficulties with controlling motors through the servo shield, which we've documented and rescheduled for Sprint 3.
+
+**Technical Progress**:
+
+Our team made substantial advancements in camera algorithm development, successfully implementing detection systems that track both full-body and upper-body movement. We faced challenges with the code persistence issue identified in Sprint 1, but established workarounds to maintain development momentum. The motor control implementation remains a significant challenge, as we discovered that controlling the power via the compiler required additional details and possibly external hardware support that we had not initially anticipated.
+
+We've explored multiple approaches to resolve the servo motor power and control complexity, including testing different pin configurations and direct power connections. This task has proven more complex than originally estimated, but our investigations have helped clarify the requirements for Sprint 3.
+
+**Stakeholder Feedback and Response**:
+
+**1. Tutor Feedback**:
+
+Our tutor reviewed our Sprint 2 progress and provided constructive feedback:
+请补上
+
+We have incorporated this feedback into our planning for Sprint 3, with a stronger emphasis on technical implementation and more granular task division for complex features.
+
+**2. Client Feedback**:
+
+During our Sprint 2 review with Sui Jackson, he expressed satisfaction with our progress on the detection and tracking algorithms. He was particularly impressed with the ability to detect both full-body and upper-body movement, noting that this flexibility would enhance the artistic application of the installation.
+
+The client understood the challenges we faced with motor control implementation and provided valuable suggestions for alternative approaches we might explore in Sprint 3. He emphasized that smooth movement would be critical to the artistic quality of the final installation.
+
+Sui continues to be enthusiastic about our team's understanding of the project vision and technical approach. He reinforced that the focus should remain on artistic applications rather than broader technical capabilities, which aligns with our revised stakeholder analysis.
+
+**Sprint Retrospective**:
+
+**1. Start (What to Begin)**:
+
+1. **Prioritize Hardware Integration**
+   * Dedicate more focused time to resolving the servo motor control issues
+   * Consider alternative hardware approaches if current methods remain problematic
+   * Schedule specific technical sessions focused solely on hardware challenges
+
+2. **Enhance Testing Procedures**
+   * Implement more systematic testing for the detection algorithms under various conditions
+   * Create test scenarios that more closely mimic real-world installation environments
+   * Document test results more thoroughly to inform future refinements
+
+3. **Accelerate Implementation Timeline**
+   * Move from research and exploration to committed implementation approaches
+   * Set more specific daily goals within the weekly workflow
+   * Increase pair programming sessions for complex technical challenges
+
+**2. Stop (What to Cease)**:
+
+1. **Reduce Hardware Configuration Experimentation Without Documentation**
+   * Stop trying multiple hardware configurations without systematic recording of results
+   * Avoid making hardware changes without team awareness
+
+2. **Minimize Scope Expansion**
+   * Resist adding new features before core functionality is working reliably
+   * Maintain focus on the essential tracking and movement requirements
+
+3. **Eliminate Parallel Technical Paths**
+   * Stop pursuing multiple technical solutions simultaneously
+   * Make definitive decisions on technical approaches before implementation
+
+**3. Continue (What to Maintain)**:
+
+1. **Maintain Strong Team Communication**
+   * Continue our effective start-of-day meetings and collaborative problem-solving
+   * Keep documentation updated to reflect current understanding and progress
+
+2. **Preserve Learning Culture**
+   * Continue dedicating time to understand the technologies being used
+   * Maintain knowledge sharing between camera algorithm and motor control teams
+
+3. **Sustain Client Engagement**
+   * Continue regular updates and demonstrations for our client
+   * Keep artistic vision and user experience as central guiding principles
+
+**4. Next Steps Action Plan**:
+
+For Sprint 3, we will reorganize our approach to the motor control challenge by researching alternative power supply methods and creating a more structured testing protocol. We will also complete the integration of our detection algorithms with the visual feedback system. Each team member has clear assignments based on our technical expertise, with deadlines that allow for testing and refinement before the sprint conclusion. We have created more detailed subtasks for complex items to better track progress and identify blockers early.
+
+**Adjustments for Next Sprint**:
+
+- Prioritize servo motor integration and control as the primary technical focus
+- Implement a more structured approach to hardware testing and configuration
+- Complete the privacy notification mechanism based on tutor feedback
+- Integrate detection algorithms with visual feedback components
+- Begin end-to-end system testing with available components even if all features aren't complete

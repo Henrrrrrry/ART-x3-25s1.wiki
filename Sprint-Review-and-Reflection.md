@@ -106,17 +106,15 @@ We completed one planned milestone as expected, implementing a robust detection 
 
 **Technical Progress**:
 
-Our team made substantial advancements in camera algorithm development, successfully implementing detection systems that track both full-body and upper-body movement. We faced challenges with the code persistence issue identified in Sprint 1, but established workarounds to maintain development momentum. The motor control implementation remains a significant challenge, as we discovered that controlling the power via the compiler required additional details and possibly external hardware support that we had not initially anticipated.
+Our team made substantial advancements in camera algorithm development, successfully implementing detection systems that track both full-body and upper-body movement. We resolved the code persistence issue identified in Sprint 1 by storing our code in appropriate folders within the hardware, allowing us to maintain our work between sessions. The motor control implementation remains a significant challenge, as we discovered that controlling the power via the compiler required additional details and possibly external hardware support that we had not initially anticipated.
 
 We've explored multiple approaches to resolve the servo motor power and control complexity, including testing different pin configurations and direct power connections. This task has proven more complex than originally estimated, but our investigations have helped clarify the requirements for Sprint 3.
 
 **Stakeholder Feedback and Response**:
 
 **1. Tutor Feedback**:
-
 Our tutor reviewed our Sprint 2 progress and provided constructive feedback:
 请补上
-
 We have incorporated this feedback into our planning for Sprint 3, with a stronger emphasis on technical implementation and more granular task division for complex features.
 
 **2. Client Feedback**:
@@ -180,4 +178,6 @@ For Sprint 3, we will reorganize our approach to the motor control challenge by 
 
 **Adjustments for Next Sprint**:
 
-补上
+- Prioritize servo motor integration and control as the primary technical focus
+- Implement a more structured approach to hardware testing and configuration
+- Begin end-to-end system testing with available components even if all features aren't complete

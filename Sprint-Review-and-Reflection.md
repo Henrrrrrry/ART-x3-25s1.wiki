@@ -178,6 +178,8 @@ For Sprint 3, we will reorganize our approach to the motor control challenge by 
 
 **Adjustments for Next Sprint**:
 
-- Prioritize servo motor integration and control as the primary technical focus
-- Implement a more structured approach to hardware testing and configuration
-- Begin end-to-end system testing with available components even if all features aren't complete
+- Make servo motor control our highest technical priority
+- Adopt a structured hardware testing framework
+- Initiate end-to-end system integration testing
+- Improve task granularity and accountability
+- Reinforce the link between technical development and artistic vision

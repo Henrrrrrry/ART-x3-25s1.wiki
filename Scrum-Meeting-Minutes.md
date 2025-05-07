@@ -175,3 +175,37 @@
 
 **Next Meeting**
 30/04/2025
+
+## Week 9
+
+
+
+**Date**: 30/04/2025
+
+**Meeting Facilitor**: Sasha P.
+
+**Attendees**: Qianwen Shen, Jia hou, Muchen Li, Hongyu Li, Leliang Wang, Zijun Zhou
+
+**Minute Taker**: Jia Hou
+
+**Today's progress**:
+1. [Qianwen Shen]: Studied motor functionality and continue working on full-angle motor movement.
+2. [Jia Hou]: Recorded the Scrum meeting, wrote sprint2 review and wrote assignment.
+3. [Muchen Li]: Wrote sprint2 review and wrote assignment.
+4. [Hongyu Li]: Improve algorithm prioritizing full-body detection, with fallback to upper-body when necessary.
+5. [Leliang Wang]: Studied motor functionality and continue working on full-angle motor movement with qianwen.
+6. [Zijun Zhou]: Improve algorithm prioritizing full-body detection, with fallback to upper-body when necessary with hongyu.
+
+
+**Blockers & Issues**
+
+- Smooth performance requires sacrificing detection precision under current conditions.
+
+
+**Problems for Next Week**
+- Working on uno R3, motor and body detection.
+- Prepare for sprint3.
+
+
+**Next Meeting**
+07/05/2025

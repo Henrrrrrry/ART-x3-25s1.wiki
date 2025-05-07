@@ -210,3 +210,37 @@
 
 **Next Meeting**
 07/05/2025
+
+## Week 10
+
+
+
+**Date**: 07/05/2025
+
+**Meeting Facilitor**: Sasha P.
+
+**Attendees**: Qianwen Shen, Jia hou, Muchen Li, Hongyu Li, Leliang Wang, Zijun Zhou
+
+**Minute Taker**: Jia Hou
+
+**Today's progress**:
+1. [Qianwen Shen]: Make the poster.
+2. [Jia Hou]: Recorded the Scrum meeting, make the video.
+3. [Muchen Li]: Make the video.
+4. [Hongyu Li]: Improve algorithm prioritizing full-body detection.
+5. [Leliang Wang]: Make the poster with qianwen.
+6. [Zijun Zhou]: Improve algorithm prioritizing full-body detection with hongyu.
+
+
+**Blockers & Issues**
+
+- Smooth performance requires sacrificing detection precision under current conditions.
+- Shout of time.
+
+
+**Problems for Next Week**
+- Prepare for sprint3.
+
+
+**Next Meeting**
+14/05/2025

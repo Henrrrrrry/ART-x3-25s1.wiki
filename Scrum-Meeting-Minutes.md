@@ -205,6 +205,7 @@
 **Problems for Next Week**
 - Working on uno R3, motor and body detection.
 - Prepare for sprint3.
+- Accomplish poster & Pitch.
 
 
 **Next Meeting**

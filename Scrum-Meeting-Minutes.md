@@ -228,19 +228,19 @@
 **Minute Taker**: Jia Hou
 
 **Today's progress**:
-1. [Qianwen Shen]: Make the poster，complete the rotation of the motor.
-2. [Jia Hou]: Recorded the Scrum meeting, make the video.
-3. [Muchen Li]: Recorded the client meeting, make the video.
-4. [Hongyu Li]: Improve algorithm prioritizing full-body detection.
-5. [Leliang Wang]: Make the poster，complete the rotation of the motor with qianwen.
-6. [Zijun Zhou]: Improve algorithm prioritizing full-body detection with hongyu.
+1. [Qianwen Shen]: Designed the poster and completed motor rotation control, including speed adjustment and stopping. Integrated with Henry to control the camera, keeping the person centered on the screen based on their position. However, the connection is not yet complete, so full system testing and final presentation are still pending.
+2. [Jia Hou]: Recorded the Scrum meeting.
+3. [Muchen Li]: Recorded the client meeting.
+4. [Hongyu Li]: Improved the algorithm to prioritize full-body detection, ensuring the person stays centered.
+5. [Leliang Wang]: Designed the poster and completed motor rotation with Qianwen, resolving the issue of the motor not rotating by using a new control board.
+6. [Zijun Zhou]: Worked with Hongyu to improve the full-body detection algorithm. Tested the camera tracking, finding that upper-body detection performed better. Identified the need for an external power supply.
 
 
 **Blockers & Issues**
 
 - Smooth performance requires sacrificing detection precision under current conditions.
 - Shout of time.
-
+- Noted that when tracking two objects, only one was successfully tracked, suggesting upper-body detection is more reliable. 
 
 **Problems for Next Week**
 - Prepare for sprint3.
@@ -263,12 +263,12 @@
 **Minute Taker**: Jia Hou
 
 **Today's progress**:
-1. [Qianwen Shen]: Make the poster，complete the rotation of the motor.
+1. [Qianwen Shen]: Make the poster，complete the rotation of the motor.实现motor转动，控制速度，停止，接入henry，根据人在画面的不同位置移动canmer让人保持在中间，还没有链接，无法进行完整测试实现最终呈现效果
 2. [Jia Hou]: Recorded the Scrum meeting.
 3. [Muchen Li]: Recorded the client meeting.
-4. [Hongyu Li]: Improve algorithm prioritizing full-body detection.
-5. [Leliang Wang]: Make the poster，complete the rotation of the motor with qianwen.
-6. [Zijun Zhou]: Improve algorithm prioritizing full-body detection with hongyu.
+4. [Hongyu Li]: Improve algorithm prioritizing full-body detection.在中间 不再就停
+5. [Leliang Wang]: Make the poster，complete the rotation of the motor with qianwen.解决为什么不转，拿新接版
+6. [Zijun Zhou]: Improve algorithm prioritizing full-body detection with hongyu.测试相机追踪算法，上半身比较起作用，两个猫只有一个起作用，认为上半身可靠，需要外部电源，risk assessment
 
 
 **Blockers & Issues**

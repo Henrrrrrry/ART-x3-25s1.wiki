@@ -229,8 +229,8 @@
 
 **Today's progress**:
 1. [Qianwen Shen]: Designed the poster and completed motor rotation control, including speed adjustment and stopping. Integrated with Henry to control the camera, keeping the person centered on the screen based on their position. However, the connection is not yet complete, so full system testing and final presentation are still pending.
-2. [Jia Hou]: Recorded the Scrum meeting.
-3. [Muchen Li]: Recorded the client meeting.
+2. [Jia Hou]: Recorded the Scrum meeting, made video.
+3. [Muchen Li]: Recorded the client meeting, made video.
 4. [Hongyu Li]: Improved the algorithm to prioritize full-body detection, ensuring the person stays centered.
 5. [Leliang Wang]: Designed the poster and completed motor rotation with Qianwen, resolving the issue of the motor not rotating by using a new control board.
 6. [Zijun Zhou]: Worked with Hongyu to improve the full-body detection algorithm. Tested the camera tracking, finding that upper-body detection performed better. Identified the need for an external power supply.

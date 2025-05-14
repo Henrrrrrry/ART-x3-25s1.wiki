@@ -1,5 +1,3 @@
-# Delivery Plan
-
 ## Project Delivery Goals
 1. Complete the camera tracking functionality with reliable human detection
 2. Finalize documentation for both technical implementation and user operation

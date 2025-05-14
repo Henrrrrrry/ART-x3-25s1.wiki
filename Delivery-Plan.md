@@ -1,4 +1,4 @@
-# ART³ Delivery Plan
+# Delivery Plan
 
 ## Project Delivery Goals
 1. Complete the camera tracking functionality with reliable human detection

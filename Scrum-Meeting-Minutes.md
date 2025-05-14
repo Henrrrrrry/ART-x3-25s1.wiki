@@ -268,7 +268,6 @@
 3. [Muchen Li]: Recorded the client meeting.
 4. [Hongyu Li]: Enable the camera to track the body to the center.
 5. [Leliang Wang]: Including speed adjustment and stopping. Integrated with Henry to control the camera, keeping the person centered on the screen based on their position. However, the connection is not yet complete, so full system testing and final presentation are still pending.
-2. [Jia Hou]: Recorded the Scrum meeting.
 6. [Zijun Zhou]: Wrote risk assessment, work with Hongyu.
 
 

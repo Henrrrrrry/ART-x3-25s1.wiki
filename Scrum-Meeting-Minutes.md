@@ -248,3 +248,39 @@
 
 **Next Meeting**
 14/05/2025
+
+***
+## Week 11
+
+
+
+**Date**: 14/05/2025
+
+**Meeting Facilitor**: Sasha P.
+
+**Attendees**: Qianwen Shen, Jia hou, Muchen Li, Hongyu Li, Leliang Wang, Zijun Zhou
+
+**Minute Taker**: Jia Hou
+
+**Today's progress**:
+1. [Qianwen Shen]: Make the poster，complete the rotation of the motor.
+2. [Jia Hou]: Recorded the Scrum meeting.
+3. [Muchen Li]: Recorded the client meeting.
+4. [Hongyu Li]: Improve algorithm prioritizing full-body detection.
+5. [Leliang Wang]: Make the poster，complete the rotation of the motor with qianwen.
+6. [Zijun Zhou]: Improve algorithm prioritizing full-body detection with hongyu.
+
+
+**Blockers & Issues**
+
+- The connection between each part.
+- Make each part run smoothly.
+
+
+**Problems for Next Week**
+- Finish the project.
+- Prepare for sprint3.
+
+
+**Next Meeting**
+21/05/2025

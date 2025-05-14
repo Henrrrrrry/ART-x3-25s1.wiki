@@ -194,7 +194,7 @@
 **Today's progress**:
 1. [Qianwen Shen]: Studied motor functionality and continue working on full-angle motor movement.
 2. [Jia Hou]: Recorded the Scrum meeting, wrote sprint2 review and wrote assignment.
-3. [Muchen Li]: Wrote sprint2 review and wrote assignment.
+3. [Muchen Li]: Wrote sprint2 review and wrote assignment, recorded the client meeting,
 4. [Hongyu Li]: Improve algorithm prioritizing full-body detection, with fallback to upper-body when necessary.
 5. [Leliang Wang]: Studied motor functionality and continue working on full-angle motor movement with qianwen.
 6. [Zijun Zhou]: Improve algorithm prioritizing full-body detection, with fallback to upper-body when necessary with hongyu.
@@ -230,7 +230,7 @@
 **Today's progress**:
 1. [Qianwen Shen]: Make the poster，complete the rotation of the motor.
 2. [Jia Hou]: Recorded the Scrum meeting, make the video.
-3. [Muchen Li]: Make the video.
+3. [Muchen Li]: Recorded the client meeting,Make the video.
 4. [Hongyu Li]: Improve algorithm prioritizing full-body detection.
 5. [Leliang Wang]: Make the poster，complete the rotation of the motor with qianwen.
 6. [Zijun Zhou]: Improve algorithm prioritizing full-body detection with hongyu.

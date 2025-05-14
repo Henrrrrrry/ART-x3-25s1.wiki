@@ -228,7 +228,7 @@
 **Minute Taker**: Jia Hou
 
 **Today's progress**:
-1. [Qianwen Shen]: Designed the poster and completed motor rotation control, including speed adjustment and stopping. Integrated with Henry to control the camera, keeping the person centered on the screen based on their position. However, the connection is not yet complete, so full system testing and final presentation are still pending.
+1. [Qianwen Shen]: Designed the poster and completed motor rotation control, completed the control of the motor. 
 2. [Jia Hou]: Recorded the Scrum meeting, made video.
 3. [Muchen Li]: Recorded the client meeting, made video.
 4. [Hongyu Li]: Improved the algorithm to prioritize full-body detection, ensuring the person stays centered.
@@ -263,12 +263,13 @@
 **Minute Taker**: Jia Hou
 
 **Today's progress**:
-1. [Qianwen Shen]: 
+1. [Qianwen Shen]: Including speed adjustment and stopping. Integrated with Henry to control the camera, keeping the person centered on the screen based on their position. However, the connection is not yet complete, so full system testing and final presentation are still pending.
 2. [Jia Hou]: Recorded the Scrum meeting.
 3. [Muchen Li]: Recorded the client meeting.
-4. [Hongyu Li]: 
-5. [Leliang Wang]: 
-6. [Zijun Zhou]: Wrote risk assessment
+4. [Hongyu Li]: Enable the camera to track the body to the center.
+5. [Leliang Wang]: Including speed adjustment and stopping. Integrated with Henry to control the camera, keeping the person centered on the screen based on their position. However, the connection is not yet complete, so full system testing and final presentation are still pending.
+2. [Jia Hou]: Recorded the Scrum meeting.
+6. [Zijun Zhou]: Wrote risk assessment, work with Hongyu.
 
 
 **Blockers & Issues**

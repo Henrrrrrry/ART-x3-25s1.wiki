@@ -263,12 +263,12 @@
 **Minute Taker**: Jia Hou
 
 **Today's progress**:
-1. [Qianwen Shen]: Make the poster，complete the rotation of the motor.实现motor转动，控制速度，停止，接入henry，根据人在画面的不同位置移动canmer让人保持在中间，还没有链接，无法进行完整测试实现最终呈现效果
+1. [Qianwen Shen]: 
 2. [Jia Hou]: Recorded the Scrum meeting.
 3. [Muchen Li]: Recorded the client meeting.
-4. [Hongyu Li]: Improve algorithm prioritizing full-body detection.在中间 不再就停
-5. [Leliang Wang]: Make the poster，complete the rotation of the motor with qianwen.解决为什么不转，拿新接版
-6. [Zijun Zhou]: Improve algorithm prioritizing full-body detection with hongyu.测试相机追踪算法，上半身比较起作用，两个猫只有一个起作用，认为上半身可靠，需要外部电源，risk assessment
+4. [Hongyu Li]: 
+5. [Leliang Wang]: 
+6. [Zijun Zhou]: Wrote risk assessment
 
 
 **Blockers & Issues**

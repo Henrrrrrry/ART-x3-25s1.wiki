@@ -11,6 +11,7 @@ FOR interactive installation artists WHO need to create engaging interactive exp
 - [Delivery-Plan](https://github.com/Henrrrrrry/ART-x3-25s1/wiki/Delivery-Plan)
 - [License](https://github.com/Henrrrrrry/ART-x3-25s1/wiki/License)
 - [Personas](https://github.com/Henrrrrrry/ART-x3-25s1/wiki/Personas)
+- [Risk-Assessment](https://github.com/Henrrrrrry/ART-x3-25s1/wiki/Risk-Assessment)
 - [Scenario](https://github.com/Henrrrrrry/ART-x3-25s1/wiki/Scenario)
 - [Scrum-Meeting-Minutes](https://github.com/Henrrrrrry/ART-x3-25s1/wiki/Scrum-Meeting-Minutes)
 - [Sprint Review and Reflection](https://github.com/Henrrrrrry/ART-x3-25s1/wiki/Sprint-Review-and-Reflection)

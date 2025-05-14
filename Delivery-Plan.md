@@ -18,14 +18,12 @@
 ### Documentation Package
 1. **User Manual**
    - System setup instructions
-   - Camera positioning guidelines
    - Operation procedures
    - Troubleshooting guide
    - Future integration instructions for spotlight component
 
 2. **Technical Documentation**
    - System architecture diagram
-   - Component interaction flowchart
    - Algorithm explanation
    - Hardware specifications
    - Dependencies list with versions
@@ -33,16 +31,13 @@
 
 3. **Installation Guide**
    - Physical setup requirements
-   - Optimal camera placement instructions
    - Environmental considerations (lighting, spacing)
    - Required tools and components list
    - Step-by-step assembly instructions
 
 ### Code and Software
 - Final version of tracking algorithm
-- Testing scripts
 - Configuration files
-- Calibration tools
 - Any custom libraries or dependencies
 
 ### Hardware Components
@@ -62,11 +57,9 @@
 - [ ] Client comfortable with taking ownership
 
 ## Delivery Timeline
-- **Week 10**: Finalize delivery plan with client and tutor approval
-- **Week 11**: Complete documentation and prepare demonstration
+- **Week 11**: Finalize delivery plan with client and tutor approval and Complete documentation 
 - **Week 12**: Final demonstration, handover session, and confirmation of receipt
 
 ## Post-Delivery Support
-- One week of email support for questions after final handover
 - Repository of common issues and solutions
 - Contact information for team members for future consultation if needed

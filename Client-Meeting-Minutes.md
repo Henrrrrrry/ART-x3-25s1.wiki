@@ -211,7 +211,7 @@ I'll create two more weeks of meeting minutes following the format you provided.
 **Next Meeting**
 16/04/2025
 
-## Week 7
+## Week 8
 **Date:** 16/04/2025
 **Client:** Sui Jackson
 **Attendees:** Qianwen Shen, Jia Hou, Muchen Li, Hongyu Li, Leliang Wang, Zijun Zhou
@@ -255,7 +255,7 @@ I'll create two more weeks of meeting minutes following the format you provided.
 **Next Meeting**
 23/04/2025
 
-## Week 8
+## Week 9
 **Date:** 23/04/2025
 **Client:** Sui Jackson
 **Attendees:** Qianwen Shen, Jia Hou, Muchen Li, Hongyu Li, Leliang Wang, Zijun Zhou
@@ -300,6 +300,86 @@ I'll create two more weeks of meeting minutes following the format you provided.
 
 **Next Meeting**
 30/04/2025
+
+## Week 10
+**Date:** 30/04/2025
+**Client:** Sui Jackson
+**Attendees:** Qianwen Shen, Jia Hou, Muchen Li, Hongyu Li, Leliang Wang, Zijun Zhou
+**Agenda**:
+1. Sprint 2 review summary
+2. Motor functionality progress
+3. Algorithm improvement update
+4. Planning for Sprint 3
+**Discussion Points**
+1. **Motor Movement Implementation**
+   * Qianwen Shen and Leliang Wang presented progress on full-angle motor movement
+   * Demonstrated improved rotation capabilities with smoother transitions
+   * Client provided feedback on motor response time
+   * Team discussed optimization opportunities for motor control
+2. **Detection Algorithm Enhancement**
+   * Hongyu Li and Zijun Zhou showcased improvements to full-body detection algorithm
+   * Implemented fallback mechanism to upper-body detection when necessary
+   * Presented performance metrics showing increased detection consistency
+   * Client acknowledged progress but requested further accuracy improvements
+3. **Project Documentation**
+   * Team presented updated Sprint 2 review documentation
+   * Jia Hou and Muchen Li shared assignment progress
+   * Discussed documentation requirements for upcoming deliverables
+   * Client emphasized importance of comprehensive technical documentation
+4. **Performance Optimization Trade-offs**
+   * Team identified continued challenges with balancing detection precision and performance
+   * Discussed hardware limitations and potential solutions
+   * Client provided guidance on acceptable performance thresholds
+   * Agreement to prioritize consistent performance over maximum precision
+**Action Items**
+* Continue development of motor functionality with focus on rotation control
+* Further refine body detection algorithms for improved accuracy
+* Complete Sprint 2 documentation and prepare for Sprint 3 planning
+* Begin preparations for final poster and pitch presentation
+* Conduct additional testing under various operational conditions
+* Schedule next client review with demonstration of key improvements
+**Next Meeting**
+07/05/2025
+
+## Week 11
+**Date:** 07/05/2025
+**Client:** Sui Jackson
+**Attendees:** Qianwen Shen, Jia Hou, Muchen Li, Hongyu Li, Leliang Wang, Zijun Zhou
+**Agenda**:
+1. Final sprint progress update
+2. Motor rotation progress
+3. Demonstration video preparation
+4. Project poster development
+**Discussion Points**
+1. **Motor Rotation Implementation**
+   * Qianwen Shen and Leliang Wang demonstrated motor rotation functionality, but still not complete
+   * Showcased smooth transitions between positioning angles
+   * Client expressed satisfaction with improvements
+   * Discussed potential refinements for production implementation
+2. **Detection Algorithm Finalization**
+   * Hongyu Li and Zijun Zhou presented optimized full-body detection algorithm
+   * Performance metrics showed significant improvement from initial implementation
+   * Client provided feedback on detection accuracy under different conditions
+   * Team addressed remaining edge cases in detection reliability
+3. **Demonstration Materials**
+   * Jia Hou and Muchen Li shared progress on project video development
+   * Team reviewed initial poster designs by Qianwen Shen and Leliang Wang
+   * Client provided feedback on messaging and technical content
+   * Discussed key points to emphasize in final presentations
+4. **Project Timeline**
+   * Team presented updated timeline for Sprint 3 completion
+   * Identified time constraints and prioritized remaining deliverables
+   * Client aligned expectations for final demonstration
+   * Discussed potential follow-up activities post-project completion
+**Action Items**
+* Finalize motor rotation implementation with integrated detection system
+* Complete demonstration video with key functionality highlights
+* Finish project poster with client-approved messaging
+* Prepare for Sprint 3 final review
+* Compile comprehensive project documentation
+* Address any remaining technical issues before final presentation
+**Next Meeting**
+14/05/2025
 
 
 **[Go back to home page](https://github.com/Henrrrrrry/ART-x3-25s1/wiki/)**

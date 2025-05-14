@@ -8,6 +8,7 @@ FOR interactive installation artists WHO need to create engaging interactive exp
 
 ## Quick Links
 - [Client-Meeting-Minutes](https://github.com/Henrrrrrry/ART-x3-25s1/wiki/Client-Meeting-Minutes)
+- [Delivery-Plan](https://github.com/Henrrrrrry/ART-x3-25s1/wiki/Delivery-Plan)
 - [License](https://github.com/Henrrrrrry/ART-x3-25s1/wiki/License)
 - [Personas](https://github.com/Henrrrrrry/ART-x3-25s1/wiki/Personas)
 - [Scenario](https://github.com/Henrrrrrry/ART-x3-25s1/wiki/Scenario)

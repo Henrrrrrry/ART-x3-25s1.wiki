@@ -224,11 +224,11 @@
 **Minute Taker**: Jia Hou
 
 **Today's progress**:
-1. [Qianwen Shen]: Make the poster.
+1. [Qianwen Shen]: Make the poster，complete the rotation of the motor.
 2. [Jia Hou]: Recorded the Scrum meeting, make the video.
 3. [Muchen Li]: Make the video.
 4. [Hongyu Li]: Improve algorithm prioritizing full-body detection.
-5. [Leliang Wang]: Make the poster with qianwen.
+5. [Leliang Wang]: Make the poster，complete the rotation of the motor with qianwen.
 6. [Zijun Zhou]: Improve algorithm prioritizing full-body detection with hongyu.
 
 

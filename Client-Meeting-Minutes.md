@@ -381,5 +381,37 @@ I'll create two more weeks of meeting minutes following the format you provided.
 **Next Meeting**
 14/05/2025
 
+## Week 11
+**Date:** 14/05/2025
+**Client:** Sui Jackson
+**Attendees:** Qianwen Shen, Jia Hou, Muchen Li, Hongyu Li, Leliang Wang, Zijun Zhou
+**Agenda**:
+1. Final integration update
+2. Motor control refinements
+3. Tracking implementation status
+4. Project completion timeline
+**Discussion Points**
+1. **Motor Control Enhancements**
+   * Qianwen Shen and Leliang Wang demonstrated speed adjustment and stopping functionality
+   * Presented integration progress with camera tracking system
+   * Client provided feedback on motion control responsiveness
+   * Discussed remaining challenges with complete system integration
+2. **Camera Tracking Implementation**
+   * Hongyu Li showcased improved camera tracking that centers on detected bodies
+   * Zijun Zhou presented risk assessment for tracking system
+   * Client expressed interest in tracking reliability under various conditions
+   * Team acknowledged integration challenges between tracking and motor control
+3. **System Integration Status**
+   * Team presented current state of component connectivity
+   * Identified remaining connection issues between subsystems
+   * Client provided guidance on integration priorities for final presentation
+   * Discussed contingency plans if full integration isn't completed in time
+4. **Project Documentation**
+   * Jia Hou and Muchen Li updated on documentation progress
+   * Zijun Zhou presented risk assessment documentation
+   * Client emphasized importance of thorough technical documentation
+   * Team outlined final documentation deliverables for project completion
+
+
 
 **[Go back to home page](https://github.com/Henrrrrrry/ART-x3-25s1/wiki/)**

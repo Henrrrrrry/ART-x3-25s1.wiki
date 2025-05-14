@@ -211,7 +211,7 @@ I'll create two more weeks of meeting minutes following the format you provided.
 **Next Meeting**
 16/04/2025
 
-## Week 8
+## Week 7
 **Date:** 16/04/2025
 **Client:** Sui Jackson
 **Attendees:** Qianwen Shen, Jia Hou, Muchen Li, Hongyu Li, Leliang Wang, Zijun Zhou
@@ -255,7 +255,7 @@ I'll create two more weeks of meeting minutes following the format you provided.
 **Next Meeting**
 23/04/2025
 
-## Week 9
+## Week 8
 **Date:** 23/04/2025
 **Client:** Sui Jackson
 **Attendees:** Qianwen Shen, Jia Hou, Muchen Li, Hongyu Li, Leliang Wang, Zijun Zhou
@@ -301,7 +301,7 @@ I'll create two more weeks of meeting minutes following the format you provided.
 **Next Meeting**
 30/04/2025
 
-## Week 10
+## Week 9
 **Date:** 30/04/2025
 **Client:** Sui Jackson
 **Attendees:** Qianwen Shen, Jia Hou, Muchen Li, Hongyu Li, Leliang Wang, Zijun Zhou
@@ -341,7 +341,7 @@ I'll create two more weeks of meeting minutes following the format you provided.
 **Next Meeting**
 07/05/2025
 
-## Week 11
+## Week 10
 **Date:** 07/05/2025
 **Client:** Sui Jackson
 **Attendees:** Qianwen Shen, Jia Hou, Muchen Li, Hongyu Li, Leliang Wang, Zijun Zhou
@@ -352,32 +352,32 @@ I'll create two more weeks of meeting minutes following the format you provided.
 4. Project poster development
 **Discussion Points**
 1. **Motor Rotation Implementation**
-   * Qianwen Shen and Leliang Wang demonstrated motor rotation functionality, but still not complete
-   * Showcased smooth transitions between positioning angles
+   * Qianwen Shen and Leliang Wang demonstrated motor rotation functionality using a new control board
+   * Resolved previous issues that prevented motor rotation
    * Client expressed satisfaction with improvements
    * Discussed potential refinements for production implementation
-2. **Detection Algorithm Finalization**
+2. **Detection Algorithm Assessment**
    * Hongyu Li and Zijun Zhou presented optimized full-body detection algorithm
-   * Performance metrics showed significant improvement from initial implementation
-   * Client provided feedback on detection accuracy under different conditions
-   * Team addressed remaining edge cases in detection reliability
+   * Testing revealed upper-body detection performed more reliably than full-body detection
+   * Identified limitation of tracking only one object successfully when multiple objects present
+   * Team noted need for external power supply to improve performance
 3. **Demonstration Materials**
    * Jia Hou and Muchen Li shared progress on project video development
-   * Team reviewed initial poster designs by Qianwen Shen and Leliang Wang
+   * Team presented poster designs by Qianwen Shen and Leliang Wang
    * Client provided feedback on messaging and technical content
    * Discussed key points to emphasize in final presentations
-4. **Project Timeline**
-   * Team presented updated timeline for Sprint 3 completion
-   * Identified time constraints and prioritized remaining deliverables
-   * Client aligned expectations for final demonstration
-   * Discussed potential follow-up activities post-project completion
+4. **Technical Challenges**
+   * Team presented trade-off between smooth performance and detection precision
+   * Discussed time constraints affecting development pace
+   * Client acknowledged challenges and provided guidance on priorities
+   * Agreement to focus on reliable performance within hardware limitations
 **Action Items**
 * Finalize motor rotation implementation with integrated detection system
 * Complete demonstration video with key functionality highlights
 * Finish project poster with client-approved messaging
 * Prepare for Sprint 3 final review
-* Compile comprehensive project documentation
-* Address any remaining technical issues before final presentation
+* Investigate external power supply solution for improved performance
+* Address remaining issues with tracking multiple objects if time permits
 **Next Meeting**
 14/05/2025
 

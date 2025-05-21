@@ -222,17 +222,17 @@ During the Sprint 3 check-in, the client was highly satisfied with the system's 
 
 **1. Start (What to Begin)**:
 
-1. * Allocate more structured time to system testing under varying spatial and lighting conditions.
+1. Allocate more structured time to system testing under varying spatial and lighting conditions.
 
-2. * Begin preparing post-project documentation, including maintenance guides and user support materials.
+2. Begin preparing post-project documentation, including maintenance guides and user support materials.
 
-3. * Finialize fallback responses for error handling during long runtime sessions.
+3. Finalize fallback responses for error handling during long runtime sessions.
 
 
 **2. Stop (What to Cease)**:
 
-1. * Avoid further hardware reconfiguration unless strictly necessary, as the current setup is now stable.
+1. Avoid further hardware reconfiguration unless strictly necessary, as the current setup is now stable.
 
-2. * Stop spending time on feature expansion outside core artistic functionality.
+2. Stop spending time on feature expansion outside core artistic functionality.
 
-3. * Cease redundant debugging efforts by improving module logging and error traceability.
+3. Cease redundant debugging efforts by improving module logging and error traceability.

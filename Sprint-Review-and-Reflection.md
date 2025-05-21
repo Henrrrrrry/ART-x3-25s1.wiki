@@ -189,7 +189,7 @@ For Sprint 3, we will reorganize our approach to the motor control challenge by 
 - Reinforce the link between technical development and artistic vision
 
 
-# Sprint 1
+# Sprint 3
 
 
 **Sprint Overview**:

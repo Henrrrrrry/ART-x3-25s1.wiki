@@ -222,7 +222,7 @@ During the Sprint 3 check-in, the client was highly satisfied with the system's 
 
 **1. Start (What to Begin)**:
 
-1. Allocate more structured time to system testing under varying spatial and lighting conditions.
+1. Allocate more structured time to system testing under varying spatial.
 
 2. Begin preparing post-project documentation, including maintenance guides and user support materials.
 

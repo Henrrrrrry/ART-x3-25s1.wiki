@@ -284,3 +284,24 @@
 
 **Next Meeting**
 21/05/2025
+
+***
+## Week 11
+
+
+
+**Date**: 21/05/2025
+
+**Meeting Facilitor**: Sasha P.
+
+**Attendees**: Qianwen Shen, Jia hou, Muchen Li, Hongyu Li, Leliang Wang, Zijun Zhou
+
+**Minute Taker**: Jia Hou
+
+**Today's progress**:
+1. [Qianwen Shen]: Coordinated team tasks and monitored.
+2. [Jia Hou]: Completed sprint 3 review.
+3. [Muchen Li]: Completed readme.
+4. [Hongyu Li]: Reviewed the current codebase and worked on drafting and refining the technical documentation.
+5. [Leliang Wang]: Checked the completion status of PBIs and SBIs. Reviewed and documented specific Sprint 3 issues, identified any missing tasks, and refined the milestones and issue tracking for better clarity.
+6. [Zijun Zhou]: Reviewed the current codebase and worked on drafting and refining the technical documentation.

@@ -187,3 +187,52 @@ For Sprint 3, we will reorganize our approach to the motor control challenge by 
 - Initiate end-to-end system integration testing
 - Improve task granularity and accountability
 - Reinforce the link between technical development and artistic vision
+
+
+# Sprint 1
+
+
+**Sprint Overview**:
+
+During Sprint 3, our team concentrated on completing system integration and preparing for final project demonstration. Building on the technical groundwork laid in previous sprints, we successfully brought together the camera tracking module, motor control system, and detection algorithms to form a fully functional prototype. This sprint marked the transition from individual component development to holistic system performance, ensuring the project met both functional and experiential requirements.
+
+**Key Accomplishments**:
+
+We completed all planned development tasks for Sprint 3. These included implementing smooth and responsive motor rotation, achieving accurate human tracking that kept subjects centered in the frame, and synchronizing the tracking logic with motor control. The fallback strategy for upper-body detection was validated in real-world lighting conditions, and performance tuning significantly reduced latency and false positives.
+
+In parallel with technical progress, we finalized our project poster and demonstration video and prepared for the client pitch. Previous challenges such as motor control failures were resolved through hardware upgrades and refined signal logic. The system now operates reliably and as intended, with all modules—camera, motor, detection—communicating in real time.
+
+**Technical Progress**:
+
+Integration of hardware and software systems was a core focus of this sprint. The servo motors are now powered with a stable configuration, allowing for certain angle rotation, smooth speed regulation, and automatic stopping. The OpenMV-based detection algorithm is able to track human motion and prioritize center alignment of video frames.
+
+We also optimized inter-module communication latency to ensure that camera recognition results can be immediately translated into actual motor movements. By the end of Sprint 3, the system had reached a level where it could confidently demonstrate without human intervention or corrective input.
+
+**Stakeholder Feedback and Response**:
+
+**1. Tutor Feedback**:
+
+Our tutor emphasized the importance of testing consistency and encouraged us to evaluate algorithm responsiveness across grouped actions—such as people walking into frame from various angles. We addressed this by conducting controlled tests under variable lighting and movement scenarios and compiling test observations to validate tracking performance. The tutor also reiterated the need for timely client communication, prompting us to maintain regular updates and check-ins throughout the sprint.
+
+**2. Client Feedback**:
+
+During the Sprint 3 check-in, the client was highly satisfied with the system's ability to maintain smooth, responsive tracking. He appreciated the improved motor movement and noted that the fallback detection logic provided flexibility for different installation environments. The client reaffirmed the importance of focusing on artistic application and minimal technical overhead during setup—goals we were able to align with due to our simplified calibration and control process.
+
+**Sprint Retrospective**:
+
+**1. Start (What to Begin)**:
+
+1. * Allocate more structured time to system testing under varying spatial and lighting conditions.
+
+2. * Begin preparing post-project documentation, including maintenance guides and user support materials.
+
+3. * Finialize fallback responses for error handling during long runtime sessions.
+
+
+**2. Stop (What to Cease)**:
+
+1. * Avoid further hardware reconfiguration unless strictly necessary, as the current setup is now stable.
+
+2. * Stop spending time on feature expansion outside core artistic functionality.
+
+3. * Cease redundant debugging efforts by improving module logging and error traceability.
